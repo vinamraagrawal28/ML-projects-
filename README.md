@@ -1,14 +1,6 @@
 # Hourly Energy Forecasting with ARIMA
 
-An end-to-end time-series forecasting project using hourly Italian electricity load and solar-generation data from 2016. The project compares ARIMA forecasts with simple baselines and selects model parameters on a validation period before reporting a final test score.
-
-> **Goal:** learn a careful forecasting workflow: inspect the time series, keep time order intact, establish baselines, tune without using the test set, and explain results with both metrics and plots.
-
-This project is designed as a clear, reproducible learning project. It uses classical statistical time-series modelling; it is not a deep-learning model.
-
-## Project question
-
-Can historical hourly patterns help forecast later Italian electricity load and solar generation? The notebook models the two target series independently. Solar generation is not used as an input feature for the load model.
+In this I created a time-series forecasting project using hourly Italian electricity load and solar-generation data from 2016. The project compares ARIMA forecasts with simple baselines and selects model parameters on a validation period before reporting a final test score.
 
 ## Dataset
 
@@ -20,11 +12,7 @@ The project uses the 2016 hourly file `TimeSeries_TotalSolarGen_and_Load_IT_2016
 | `IT_load_new` | Total electricity load in Italy | MW |
 | `IT_solar_generation` | Actual solar electricity generation in Italy | MW |
 
-The source documentation identifies the load and solar fields in megawatts (MW). The supplied year has 8,784 hourly timestamps because 2016 was a leap year; the load series contains missing observations, while the solar series has many zero nighttime readings. A solar value of `1` means 1 MW, not a binary label.
-
-**Source:** [Open Power System Data — time series data](https://data.open-power-system-data.org/time_series/2017-07-09/), with original series attributed to ENTSO-E Transparency. Please retain this attribution and review the source terms if redistributing the dataset.
-
-The CSV is kept in `data/`. If the dataset is not present after cloning, place the supplied CSV there using the exact filename above. The notebook also looks for the CSV beside itself, in the repository root, or in an `upload/` folder.
+The source documentation identifies the load and solar fields in megawatts (MW). The supplied year has 8,784 hourly timestamps because 2016 was a leap year; the load series contains missing observations, while the solar series has many zero nighttime readings.
 
 ## Workflow
 
