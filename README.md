@@ -1,6 +1,6 @@
-# Hourly Energy Forecasting with ARIMA
+# Time Series Analysis for Energy Production
 
-In this I created a time-series forecasting project using hourly Italian electricity load and solar-generation data from 2016. The project compares ARIMA forecasts with simple baselines and selects model parameters on a validation period before reporting a final test score.
+This project uses hourly Italian electricity load and solar-generation data from 2016. It compares ARIMA forecasts with simple baselines, selects model settings on a validation period, and evaluates them on later test data.
 
 ## Dataset
 
