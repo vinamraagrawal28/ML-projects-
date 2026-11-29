@@ -41,7 +41,7 @@ ML-projects-/
 │   ├── README.md
 │   └── TimeSeries_TotalSolarGen_and_Load_IT_2016.csv
 ├── notebooks/
-│   └── Hourly_Energy_Forecasting_ARIMA_Project.ipynb
+│   └── Final_Hourly_Energy_Forecasting_ARIMA_Project.ipynb
 ├── requirements.txt
 └── README.md
 ```
@@ -56,7 +56,7 @@ ML-projects-/
    pip install -r requirements.txt
    ```
 
-4. Launch Jupyter and open `notebooks/Hourly_Energy_Forecasting_ARIMA_Project.ipynb`.
+4. Launch Jupyter and open `notebooks/Final_Hourly_Energy_Forecasting_ARIMA_Project.ipynb`.
 5. Run the notebook from top to bottom. If needed, put the CSV in `data/` with its original filename.
 
 ## Limitations and next steps
